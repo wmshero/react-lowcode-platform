@@ -1,0 +1,10 @@
+{
+  "id": "page_1",
+  "components": [
+    {
+      "id": "btn_1",
+      "type": "Button",
+      "props": { "text": "提交", "style": { "padding": "6px 12px" } }
+    }
+  ]
+}
